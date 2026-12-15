@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eu.bezliny.com/sitemap.xml
